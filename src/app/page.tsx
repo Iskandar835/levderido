@@ -48,7 +48,7 @@ function BentoSection() {
         <BentoCard
           eyebrow="Nouveauté"
           title="LE V DE RIDO"
-          description="Cette année encore, nous avons choisi une pièce de François Scharre ' Mystère au manoir Vallandry '. Une pièce hilarante, avec une once de mystère et une enquête policière rondement menée. Notre grande première aura lieu le Samedi 03 Octobre 2026 à 20h30 au Centre Culturel Tisot à La Seyne Sur Mer. D'autres dates sont en négociation, nous ne manquerons pas de vous en tenir informés. Les réservations sont vivement recommandées."
+          description="Cette année encore, nous avons choisi une pièce de François Scharre ' Mystère au manoir Vallandry '. Une pièce hilarante, avec une once de mystère et une enquête policière rondement menée. Notre première a eu lieu le 03 Octobre 2026 au Centre Culturel Tisot où, plus d'une centaine de spectateurs sont venus nous applaudir. Notre dernière aura lieu le 22 Novembre 2026 à la salle communale de Garéoult."
           graphic={
             <div className="h-80 bg-[url(/posters/mystere-au-manoir.jpg)] bg-[size:100%_650px] bg-cover bg-[left_0px_top_-10px] bg-no-repeat sm:bg-[left_0px_top_-40px]" />
           }

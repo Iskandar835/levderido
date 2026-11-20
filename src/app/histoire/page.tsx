@@ -33,9 +33,7 @@ function Testimonial() {
             <figure className="mx-auto flex max-w-xl flex-col gap-16 max-lg:text-center">
               <blockquote>
                 <p className="relative text-3xl tracking-tight text-white before:absolute before:-translate-x-full before:content-['“'] after:absolute after:content-['”'] lg:text-4xl">
-                  La passion du théâtre chevillée au corps, aujourd’hui,
-                  j’imagine et je transmets à travers des ateliers basés sur le
-                  rire, la bienveillance et le plaisir de jouer ensemble.
+                  Parce que l'exigence artistique et la bienveillance ne font qu'un, je conçois et transmet un théâtre vivant où chaque répétition est un espace d'exploration et de liberté
                 </p>
               </blockquote>
               <figcaption className="mt-auto">
@@ -96,7 +94,7 @@ function FrequentlyAskedQuestions() {
             </dt>
             <dd className="mt-4 text-sm/6 text-gray-600">
               L’histoire du LE V DE RIDO commence sur un coin de table un jour
-              de Novembre 2013, par la création de l’association et de la
+              de Novembre 2012, par la création de l’association et de la
               troupe. C’est un article paru dans Le Seynois qui fera venir à moi
               plein de personnes de tout horizon et de tout âge. Les deux
               premières pièces « L’arbre à came » en 2014 et « Par la lorgnette
@@ -123,8 +121,13 @@ function FrequentlyAskedQuestions() {
               sélectionné par le{' '}
               <span className="text-nowrap">Rotary-Club</span> de La Seyne Sur
               Mer/Saint Mandrier pour être jouer en faveur des enfants de
-              Mayotte en Février 2025. Cette année, il n’y aura qu’une
-              pièce…enfin pour le moment et ce sera « Paul m’a laissé sa clé ! »
+              Mayotte en Février 2025. Les années 2026 et 2026 voient la création de "Paul m'a laissé sa clé"
+              et "Mystère au manoir Vallandry". Le public est toujours au rendez-vous,
+              de plus en plus nombreux, et nous élargissons notre cercle en allant nous produire à Garéoult.
+              Les ateliers théâtre ont vécu deux années, mais n'ayant pas le succès escompté, nous avons préféré arrêter.
+              Nous renouons avec nos débuts, deux pièces cette année (2027) sous forme de mini-festival.
+              Le choix des pièces n'est pas totalement finalisé, alors suivez-nous sur les réseaux sociaux pour connaître
+              nos nouvelles aventures.
             </dd>
           </dl>
         </div>
@@ -145,9 +148,10 @@ function TheCompany() {
           <p className="mt-6 text-sm/6 text-gray-600">
             La troupe LE V DE RIDO a été crée en même temps que l’association,
             c’est-à-dire en 2013. Depuis plus de 33 comédiens s’y sont succédés.
-            Actuellement l&apos;association compte une vingtaine de membres et 9
-            ont un rôle dans la pièce en préparation. Les ateliers théâtre ont
-            été mis en place cette année, en 2025. Ils permettent aux nouveaux
+            Actuellement, et après l'arrêt des ateliers théâtre, la troupe compte
+            11 comédiens et tous ont un rôle, cette année, dans une des deux pièces
+            en création. Les ateliers théâtre ont
+            été mis en place en 2025. Ils permettent aux nouveaux
             adhérents de se familiariser avec les rudiments du théâtre et
             offrent à la metteur en scène l’opportunité de découvrir le
             potentiel de chacun, et pourquoi pas, de leur attribuer un rôle
@@ -186,8 +190,8 @@ function TheCompany() {
             </div>
             <div className="-mt-8 aspect-square overflow-hidden rounded-xl shadow-xl outline-1 -outline-offset-1 outline-black/10 lg:-mt-32">
               <img
-                alt="Photo de la troupe 4"
-                src="/company/troupe-4.png"
+                alt="Photo de la troupe 2026"
+                src="/company/troupe-2026-bis.jpg"
                 className="block size-full object-cover"
               />
             </div>
@@ -200,19 +204,19 @@ function TheCompany() {
             <div className="flex flex-col gap-y-2 border-b border-dotted border-gray-200 pb-4">
               <dt className="text-sm/6 text-gray-600">Pièces jouées</dt>
               <dd className="order-first text-6xl font-medium tracking-tight">
-                <AnimatedNumber start={0} end={7} />
+                <AnimatedNumber start={0} end={9} />
               </dd>
             </div>
             <div className="flex flex-col gap-y-2 border-b border-dotted border-gray-200 pb-4">
               <dt className="text-sm/6 text-gray-600">Représentations</dt>
               <dd className="order-first text-6xl font-medium tracking-tight">
-                <AnimatedNumber start={0} end={18} />
+                <AnimatedNumber start={0} end={25} />
               </dd>
             </div>
             <div className="flex flex-col gap-y-2 max-sm:border-b max-sm:border-dotted max-sm:border-gray-200 max-sm:pb-4">
               <dt className="text-sm/6 text-gray-600">Spectateurs</dt>
               <dd className="order-first text-6xl font-medium tracking-tight">
-                +<AnimatedNumber start={1800} end={2000} />
+                +<AnimatedNumber start={1800} end={2500} />
               </dd>
             </div>
             <div className="flex flex-col gap-y-2">
@@ -220,7 +224,7 @@ function TheCompany() {
                 Années d&apos;activités
               </dt>
               <dd className="order-first text-6xl font-medium tracking-tight">
-                <AnimatedNumber start={0} end={12} />
+                <AnimatedNumber start={0} end={14} />
               </dd>
             </div>
           </dl>
