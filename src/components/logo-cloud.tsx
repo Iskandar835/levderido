@@ -11,6 +11,11 @@ export function LogoCloud({
       )}
     >
       <img
+        alt="Logo théâtre gareoult"
+        src="/logo-theatres/logo-gareoult.jpg"
+        className="h-10 max-sm:mx-auto sm:h-18 lg:h-26"
+      />
+      <img
         alt="Logo théâtre Marc Baron"
         src="/logo-theatres/logo-marc-baron.png"
         className="h-10 max-sm:mx-auto sm:h-18 lg:h-26"
