@@ -88,21 +88,9 @@ function SocialLinks() {
 
 function Copyright() {
   return (
-    <div className="sm:flex sm:gap-4">
       <div className="text-sm/6 text-gray-950">
         &copy; {new Date().getFullYear()} LE V DE RIDO Inc.
       </div>
-      <div className="text-sm/6 text-gray-950">
-        Development :{' '}
-        <Link
-          href="https://www.madebysancho.com"
-          target="_blank"
-          className="from-[#fff1be] from-28% via-[#ee87cb] via-70% to-[#b060ff] bg-clip-text font-semibold hover:bg-linear-to-l hover:text-transparent"
-        >
-          SANCHO
-        </Link>
-      </div>
-    </div>
   )
 }
 
