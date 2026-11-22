@@ -14,7 +14,6 @@ import { PlusGrid, PlusGridItem, PlusGridRow } from './plus-grid'
 const links = [
   { href: '/', label: 'Accueil' },
   { href: '/histoire', label: 'Histoire' },
-  { href: '/inscription', label: 'Inscription' },
   { href: '/contact', label: 'Contact' },
 ]
 
