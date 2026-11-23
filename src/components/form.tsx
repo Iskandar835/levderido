@@ -36,13 +36,13 @@ export function Form() {
   const [isSend, setIsSend] = useState<boolean>(false)
 
   const displaySuccessFormSubmitAlert = () => {
-    setIsSend(!isSend)
+    setIsSend(true)
   }
 
   const emailJsParams = {
     serviceId: 'service_igy85ub',
     templateId: 'template_drc0ydf',
-    publickKey: 'HmPc-cC_4kLNrsYUI',
+    publicKey: 'HmPc-cC_4kLNrsYUI',
   }
 
   const sendFormToEmailJS = async (e: React.FormEvent<HTMLFormElement>) => {
@@ -55,13 +55,13 @@ export function Form() {
         emailJsParams.templateId,
         form.current,
         {
-          publicKey: emailJsParams.publickKey,
+          publicKey: emailJsParams.publicKey,
         },
       )
       form.current.reset()
       displaySuccessFormSubmitAlert()
-    } catch (error) {
-      console.error('The form parameters could not be sent :', error)
+    } catch (error: unknown) {
+      console.error("Erreur lors de l'envoi du formulaire")
     }
   }
 
