@@ -277,7 +277,7 @@ export function Testimonials() {
   )
 
   const isoToNiceDisplay = (date: string): string => {
-    return new Date(date).toLocaleString(undefined, {
+    return new Date(date).toLocaleString("fr-FR", {
       dateStyle: 'long',
     })
   }
