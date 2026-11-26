@@ -121,7 +121,7 @@ function FrequentlyAskedQuestions() {
               sélectionné par le{' '}
               <span className="text-nowrap">Rotary-Club</span> de La Seyne Sur
               Mer/Saint Mandrier pour être jouer en faveur des enfants de
-              Mayotte en Février 2025. Les années 2026 et 2026 voient la création de "Paul m'a laissé sa clé"
+              Mayotte en Février 2025. Les années 2025 et 2026 voient la création de "Paul m'a laissé sa clé"
               et "Mystère au manoir Vallandry". Le public est toujours au rendez-vous,
               de plus en plus nombreux, et nous élargissons notre cercle en allant nous produire à Garéoult.
               Les ateliers théâtre ont vécu deux années, mais n'ayant pas le succès escompté, nous avons préféré arrêter.

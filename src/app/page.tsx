@@ -48,7 +48,7 @@ function BentoSection() {
         <BentoCard
           eyebrow="Nouveauté"
           title="LE V DE RIDO"
-          description="Cette année encore, nous avons choisi une pièce de François Scharre ' Mystère au manoir Vallandry '. Une pièce hilarante, avec une once de mystère et une enquête policière rondement menée. Notre première a eu lieu le 03 Octobre 2026 au Centre Culturel Tisot où, plus d'une centaine de spectateurs sont venus nous applaudir. Notre dernière aura lieu le 22 Novembre 2026 à la salle communale de Garéoult. Et après, place aux nouvelles pièces..."
+          description="Cette année encore, nous avons choisi une pièce de François Scharre ' Mystère au manoir Vallandry '. Une pièce hilarante, avec une once de mystère et une enquête policière rondement menée. Notre première a eu lieu le 03 Octobre 2026 au Centre Culturel Tisot où, plus d'une centaine de spectateurs sont venus nous applaudir. Notre dernière a eu lieu le 22 Novembre 2026 à la salle communale de Garéoult. Et après, place aux nouvelles pièces..."
           graphic={
             <div className="h-80 bg-[url(/posters/mystere-au-manoir.jpg)] bg-[size:100%_650px] bg-cover bg-[left_0px_top_-10px] bg-no-repeat sm:bg-[left_0px_top_-40px]" />
           }
@@ -68,7 +68,7 @@ function BentoSection() {
         <BentoCard
           eyebrow="Nos"
           title="Lieux de représentations"
-          description="Les représentations auront lieu durant le mois d'Octobre, voire Novembre 2025. Nous vous communiquerons les lieux et les horaires dans la section : 'Notre prochaine pièce'."
+          description="Les représentations ont lieu durant le mois d'Octobre, voire Novembre. Nous vous communiquerons les lieux et les horaires dans la section : 'Notre prochaine pièce'."
           graphic={<Map />}
           className="lg:col-span-3 lg:rounded-bl-4xl"
         />
